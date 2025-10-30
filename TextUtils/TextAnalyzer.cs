@@ -7,7 +7,7 @@ public enum TextCase
     Lower
 }
 
-public class TextAnalyzer
+public class TextAnalyzer : ITextAnalyzer
 {
     private static readonly char[] WordSeparators = { ' ', '\t', '\n', '\r' };
         

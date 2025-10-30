@@ -2,7 +2,7 @@ using System.Text;
 
 namespace TextUtils;
 
-public class TextFormatter : ITextAnalyzer
+public class TextFormatter : ITextFormatter
 {
     public string RemoveExtraSpaces(string text)
         {

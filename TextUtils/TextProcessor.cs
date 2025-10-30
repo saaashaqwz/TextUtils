@@ -1,12 +1,5 @@
 namespace TextUtils;
 
-public enum TextCase
-{
-    Original,
-    Upper,
-    Lower
-}
-
 public class TextProcessor
 {
     private int maxLineLength = 80;
